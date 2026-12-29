@@ -8,7 +8,7 @@ _Last updated: 29 December 2026_
 
 **Who uses it.** Only the channel owner. It has no accounts and no sign-up for other people.
 
-**Google user data.** The tool asks for permission to upload videos to the owner's YouTube channel and to view that channel's account information (the `youtube.upload` and `youtube.readonly` scopes). It uses this access only to upload and schedule the owner's videos and to check that the connection works.
+**Google user data.** The tool asks for permission to upload videos to the owner's YouTube channel (the `youtube.upload` scope). It uses this access only to upload and schedule the owner's videos and to check that the connection works.
 
 **Storage.** The OAuth token is stored as an encrypted secret in the owner's GitHub repository. The tool keeps a list of the titles, dates and video IDs of its own uploads to avoid duplicates.
 
